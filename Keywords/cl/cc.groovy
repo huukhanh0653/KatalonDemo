@@ -68,8 +68,6 @@ class cc {
 		}
 	}
 
-	@Keyword
-	def
 
 	/**
 	 * Get all rows of HTML table

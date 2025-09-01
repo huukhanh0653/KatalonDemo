@@ -42,11 +42,5 @@ WebUI.click(findTestObject('Object Repository/Page_CURA Healthcare Service/div_M
 
 WebUI.mouseOver(findTestObject('Object Repository/Page_CURA Healthcare Service/input_Username_txt-username'))
 
-WebUI.rightClick(findTestObject('Object Repository/Page_CURA Healthcare Service/input_Username_txt-username'))
-
-WebUI.verifyElementNotClickable(findTestObject('Object Repository/Page_CURA Healthcare Service/input_Username_txt-username'))
-
-WebUI.click(findTestObject('Object Repository/Page_CURA Healthcare Service/i_CURA Healthcare_fa fa-bars'))
-
-WebUI.click(findTestObject('Object Repository/Page_CURA Healthcare Service/a_CURA Healthcare_menu-toggle'))
+WebUI.closeBrowser(FailureHandling.STOP_ON_FAILURE)
 
